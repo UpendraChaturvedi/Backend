@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.6.8/axios.min.js"></script>
+</head>
+<body>
+    <div id="posts"></div>
+    <script>
+        async function getRecent() {
+            // const response=await axios.get("https://jsonplaceholder.typicode.com/posts/1");
+            // const data=response.data;
+            // console.log(data);
+            const response = await axios.get("https://jsonplaceholder.typicode.com/posts");
+            console.log("done");
+            document.getElementById('posts').innerHTML=response.data.title;
+        }
+        getRecent();
+    </script>
+</body>
+</html>
